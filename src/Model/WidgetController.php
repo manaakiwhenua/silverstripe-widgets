@@ -28,7 +28,7 @@ use SilverStripe\Core\ClassInfo;
 class WidgetController extends Controller
 {
     /**
-     * @var Widget
+     * @var ?Widget
      */
     protected ?Widget $widget;
 
@@ -40,7 +40,7 @@ class WidgetController extends Controller
     );
 
     /**
-     * @param Widget $widget
+     * @param ?Widget $widget
      */
     public function __construct(?Widget $widget = null)
     {
@@ -56,7 +56,7 @@ class WidgetController extends Controller
      * @param ?string $action
      * @return string
      */
-    public function Link(?string $action = null): string
+    public function Link($action = null)
     {
         $id = ($this->widget) ? $this->widget->ID : null;
         $segment = Controller::join_links('widget', $id, $action);
@@ -95,9 +95,9 @@ class WidgetController extends Controller
     }
 
     /**
-     * @return Widget
+     * @return ?Widget
      */
-    public function getWidget(): Widget
+    public function getWidget(): ?Widget
     {
         return $this->widget;
     }

@@ -4,9 +4,9 @@ namespace SilverStripe\Widgets\Model;
 
 use SilverStripe\Control\Controller;
 use SilverStripe\Model\List\ArrayList;
+use SilverStripe\Model\List\SS_List;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\HasManyList;
-use SilverStripe\Model\List\SS_List;
 use SilverStripe\Versioned\Versioned;
 
 /**
@@ -40,6 +40,7 @@ class WidgetArea extends DataObject
      * actions stored in {@link WidgetController}.
      *
      * @return SS_List - Collection of {@link WidgetController} instances.
+     * @throws \Exception
      */
     public function WidgetControllers(): SS_List
     {

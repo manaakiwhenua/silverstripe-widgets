@@ -11,7 +11,6 @@ use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\HiddenField;
 use SilverStripe\Forms\TextField;
 use SilverStripe\ORM\DataObject;
-use SilverStripe\ORM\FieldType\DBHTMLText;
 use SilverStripe\Versioned\Versioned;
 use SilverStripe\View\SSViewer;
 
@@ -71,7 +70,7 @@ class Widget extends DataObject
     ];
 
     /**
-     * @var WidgetController
+     * @var ?WidgetController
      */
     protected ?WidgetController $controller;
 
